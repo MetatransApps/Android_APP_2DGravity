@@ -255,17 +255,17 @@ public class Activity_Menu_Levels extends Activity_Base {
 					Toast_Base.showToast_InCenter_Long(Activity_Menu_Levels.this,
 							//"\r\n"
 							//"\r\n"
-							Application_Base.getInstance().getString(R.string.unlock_level_1) + " ?"
+							Application_Base.getInstance().getString(R.string.unlock_level_question)
 							+ "\r\n"
 							+ "\r\n"
-							+ " > " + Application_Base.getInstance().getString(R.string.unlock_level_2) + " " + position
+							+ " > " + Application_Base.getInstance().getString(R.string.unlock_level_collect_stars, position)
 							+ "\r\n"
 							+ "\r\n"
 							+ "             "
 							+ Application_Base.getInstance().getString(R.string.or)
 							+ "\r\n"
 							+ "\r\n"
-							+ " > " + Application_Base.getInstance().getString(R.string.unlock_level_3) + " " + wait_time
+							+ " > " + Application_Base.getInstance().getString(R.string.unlock_level_wait, wait_time)
 							//+ "\r\n"
 							//+ "\r\n"
 							);
