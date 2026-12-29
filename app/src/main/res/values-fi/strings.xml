@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Nopeus</string>
+    <string name="space">Avaruus</string>
+    <string name="space_objects">Avaruuskappaleet</string>
+    <string name="asteroid_green">Vihreät asteroidit</string>
+    <string name="asteroid_gray">Harmaat asteroidit</string>
+    <string name="asteroid_blue_1">Siniset asteroidit 1</string>
+    <string name="asteroid_blue_2">Siniset asteroidit 2</string>
+    <string name="gravity_level_details">nopeus %1$s km/s, avaruus %2$s</string>
+
+</resources>

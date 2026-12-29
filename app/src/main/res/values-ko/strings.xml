@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">속도</string>
+    <string name="space">공간</string>
+    <string name="space_objects">우주 물체</string>
+    <string name="asteroid_green">초록 소행성</string>
+    <string name="asteroid_gray">회색 소행성</string>
+    <string name="asteroid_blue_1">파란 소행성 1</string>
+    <string name="asteroid_blue_2">파란 소행성 2</string>
+    <string name="gravity_level_details">속도 %1$s km/s, 공간 %2$s</string>
+
+</resources>

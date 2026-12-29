@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Snelheid</string>
+    <string name="space">Ruimte</string>
+    <string name="space_objects">Ruimteobjecten</string>
+    <string name="asteroid_green">Groene asteroïden</string>
+    <string name="asteroid_gray">Grijze asteroïden</string>
+    <string name="asteroid_blue_1">Blauwe asteroïden 1</string>
+    <string name="asteroid_blue_2">Blauwe asteroïden 2</string>
+    <string name="gravity_level_details">snelheid %1$s km/s, ruimte %2$s</string>
+
+</resources>

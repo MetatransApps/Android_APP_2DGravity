@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Viteză</string>
+    <string name="space">Spațiu</string>
+    <string name="space_objects">Obiecte spațiale</string>
+    <string name="asteroid_green">Asteroizi verzi</string>
+    <string name="asteroid_gray">Asteroizi gri</string>
+    <string name="asteroid_blue_1">Asteroizi albaștri 1</string>
+    <string name="asteroid_blue_2">Asteroizi albaștri 2</string>
+    <string name="gravity_level_details">viteză %1$s km/s, spațiu %2$s</string>
+
+</resources>

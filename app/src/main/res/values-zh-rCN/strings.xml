@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">速度</string>
+    <string name="space">空间</string>
+    <string name="space_objects">太空物体</string>
+    <string name="asteroid_green">绿色小行星</string>
+    <string name="asteroid_gray">灰色小行星</string>
+    <string name="asteroid_blue_1">蓝色小行星 1</string>
+    <string name="asteroid_blue_2">蓝色小行星 2</string>
+    <string name="gravity_level_details">速度 %1$s km/s，空间 %2$s</string>
+
+</resources>

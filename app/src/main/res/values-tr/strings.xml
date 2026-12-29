@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Hız</string>
+    <string name="space">Uzay</string>
+    <string name="space_objects">Uzay cisimleri</string>
+    <string name="asteroid_green">Yeşil asteroitler</string>
+    <string name="asteroid_gray">Gri asteroitler</string>
+    <string name="asteroid_blue_1">Mavi asteroitler 1</string>
+    <string name="asteroid_blue_2">Mavi asteroitler 2</string>
+    <string name="gravity_level_details">hız %1$s km/s, uzay %2$s</string>
+
+</resources>

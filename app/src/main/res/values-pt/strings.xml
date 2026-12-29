@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Velocidade</string>
+    <string name="space">Espaço</string>
+    <string name="space_objects">Objetos espaciais</string>
+    <string name="asteroid_green">Asteroides verdes</string>
+    <string name="asteroid_gray">Asteroides cinzentos</string>
+    <string name="asteroid_blue_1">Asteroides azuis 1</string>
+    <string name="asteroid_blue_2">Asteroides azuis 2</string>
+    <string name="gravity_level_details">velocidade %1$s km/s, espaço %2$s</string>
+
+</resources>

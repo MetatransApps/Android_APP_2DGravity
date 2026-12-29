@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Kecepatan</string>
+    <string name="space">Ruang</string>
+    <string name="space_objects">Objek luar angkasa</string>
+    <string name="asteroid_green">Asteroid hijau</string>
+    <string name="asteroid_gray">Asteroid abu-abu</string>
+    <string name="asteroid_blue_1">Asteroid biru 1</string>
+    <string name="asteroid_blue_2">Asteroid biru 2</string>
+    <string name="gravity_level_details">kecepatan %1$s km/s, ruang %2$s</string>
+
+</resources>

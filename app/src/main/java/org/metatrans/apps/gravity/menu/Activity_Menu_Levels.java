@@ -222,11 +222,18 @@ public class Activity_Menu_Levels extends Activity_Base {
 					
 					int left_hours = getWaitingTime_Hours(24 * colourWorld.getID());
 					String wait_time = "";
-					if ((left_hours / 24) > 0) {
-						wait_time += (left_hours / 24) + "d" + " ";
-					}
-					if ((left_hours % 24) > 0) {
-						wait_time += (left_hours % 24) + "h";
+					//Localization: complete plural phrases instead of hardcoded "d"/"h" unit suffixes
+					android.content.res.Resources wait_res = Application_Base.getInstance().getResources();
+					int wait_days = left_hours / 24;
+					int wait_hours = left_hours % 24;
+					if (wait_days > 0 && wait_hours > 0) {
+						wait_time = wait_res.getString(org.metatrans.commons.R.string.unlock_wait_days_hours,
+								wait_res.getQuantityString(org.metatrans.commons.R.plurals.unlock_wait_days, wait_days, wait_days),
+								wait_res.getQuantityString(org.metatrans.commons.R.plurals.unlock_wait_hours, wait_hours, wait_hours));
+					} else if (wait_days > 0) {
+						wait_time = wait_res.getQuantityString(org.metatrans.commons.R.plurals.unlock_wait_days, wait_days, wait_days);
+					} else if (wait_hours > 0) {
+						wait_time = wait_res.getQuantityString(org.metatrans.commons.R.plurals.unlock_wait_hours, wait_hours, wait_hours);
 					}
 					
 					

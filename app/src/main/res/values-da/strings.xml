@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Hastighed</string>
+    <string name="space">Rum</string>
+    <string name="space_objects">Rumobjekter</string>
+    <string name="asteroid_green">Grønne asteroider</string>
+    <string name="asteroid_gray">Grå asteroider</string>
+    <string name="asteroid_blue_1">Blå asteroider 1</string>
+    <string name="asteroid_blue_2">Blå asteroider 2</string>
+    <string name="gravity_level_details">hastighed %1$s km/s, rum %2$s</string>
+
+</resources>

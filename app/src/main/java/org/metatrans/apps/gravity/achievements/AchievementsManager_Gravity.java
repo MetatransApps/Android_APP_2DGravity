@@ -65,6 +65,9 @@ public class AchievementsManager_Gravity extends AchievementsManager_Base {
 	@Override
 	public void sentNotification(Context context, Integer achievementID) {
 		//Do Nothing
-		Toast_Base.showToast_InCenter(context, "Notification: New Achievement " + getConfigByID(achievementID).getName());
+		//Localization: getName() is a resource ID - it was concatenated as a number into an English fragment
+		IConfigurationAchievements notification_cfg = getConfigByID(achievementID);
+		String notification_name = notification_cfg.getName_String() != null ? notification_cfg.getName_String() : context.getString(notification_cfg.getName());
+		Toast_Base.showToast_InCenter(context, context.getString(org.metatrans.commons.R.string.achievements_toast_new_achievement, notification_name));
 	}
 }

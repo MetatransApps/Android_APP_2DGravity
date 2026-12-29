@@ -16,13 +16,14 @@ public class Configuration_World extends Configuration_World_Base {
 	
 	private String getName(float spaceMultiplier) {
 		
-		String name = Application_Base.getInstance().getString(R.string.level) + " " + getID();
+		//Localization: complete formatted resources instead of concatenated label/number/unit fragments
+		String name = Application_Base.getInstance().getString(org.metatrans.commons.R.string.level_number, getID());
 		
 		//int starsCount = WorldGenerator_Gravity.getObjectsCount();
 		
 		//name += " (" + starsCount + " " + Application_Base.getInstance().getString(R.string.balls) + ")";
-		name += " (" + Application_Base.getInstance().getString(R.string.speed) + " " + getMaxSpeed() + " km/s, "
-					+ Application_Base.getInstance().getString(R.string.space) + " " + getSpaceMultiplier() + ")";
+		name = Application_Base.getInstance().getString(org.metatrans.commons.R.string.level_name_with_details, name,
+					Application_Base.getInstance().getString(R.string.gravity_level_details, String.valueOf(getMaxSpeed()), String.valueOf(getSpaceMultiplier())));
 		
 		return name;
 	}

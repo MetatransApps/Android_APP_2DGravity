@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">ความเร็ว</string>
+    <string name="space">อวกาศ</string>
+    <string name="space_objects">วัตถุในอวกาศ</string>
+    <string name="asteroid_green">ดาวเคราะห์น้อยสีเขียว</string>
+    <string name="asteroid_gray">ดาวเคราะห์น้อยสีเทา</string>
+    <string name="asteroid_blue_1">ดาวเคราะห์น้อยสีน้ำเงิน 1</string>
+    <string name="asteroid_blue_2">ดาวเคราะห์น้อยสีน้ำเงิน 2</string>
+    <string name="gravity_level_details">ความเร็ว %1$s km/s, อวกาศ %2$s</string>
+
+</resources>

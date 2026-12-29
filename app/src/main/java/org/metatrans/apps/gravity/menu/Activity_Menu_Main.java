@@ -178,7 +178,7 @@ public class Activity_Menu_Main extends Activity_Menu_Main_Base {
 
 									Activity_Base_Ads_Banner.timestamp_last_rewarded_ad_opening = System.currentTimeMillis();
 
-									Toast_Base.showToast_InCenter_Short(Activity_Menu_Main.this, "Reward earned");
+									Toast_Base.showToast_InCenter_Short(Activity_Menu_Main.this, getString(org.metatrans.commons.R.string.reward_earned));
 								}
 							});
 						}

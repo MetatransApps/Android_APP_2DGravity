@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Prędkość</string>
+    <string name="space">Przestrzeń</string>
+    <string name="space_objects">Obiekty kosmiczne</string>
+    <string name="asteroid_green">Zielone asteroidy</string>
+    <string name="asteroid_gray">Szare asteroidy</string>
+    <string name="asteroid_blue_1">Niebieskie asteroidy 1</string>
+    <string name="asteroid_blue_2">Niebieskie asteroidy 2</string>
+    <string name="gravity_level_details">prędkość %1$s km/s, przestrzeń %2$s</string>
+
+</resources>

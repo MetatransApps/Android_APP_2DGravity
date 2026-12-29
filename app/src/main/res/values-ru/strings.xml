@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Скорость</string>
+    <string name="space">Пространство</string>
+    <string name="space_objects">Космические объекты</string>
+    <string name="asteroid_green">Зелёные астероиды</string>
+    <string name="asteroid_gray">Серые астероиды</string>
+    <string name="asteroid_blue_1">Синие астероиды 1</string>
+    <string name="asteroid_blue_2">Синие астероиды 2</string>
+    <string name="gravity_level_details">скорость %1$s км/с, пространство %2$s</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">गति</string>
+    <string name="space">अंतरिक्ष</string>
+    <string name="space_objects">अंतरिक्ष पिंड</string>
+    <string name="asteroid_green">हरे क्षुद्रग्रह</string>
+    <string name="asteroid_gray">धूसर क्षुद्रग्रह</string>
+    <string name="asteroid_blue_1">नीले क्षुद्रग्रह 1</string>
+    <string name="asteroid_blue_2">नीले क्षुद्रग्रह 2</string>
+    <string name="gravity_level_details">गति %1$s km/s, अंतरिक्ष %2$s</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">Tốc độ</string>
+    <string name="space">Không gian</string>
+    <string name="space_objects">Vật thể không gian</string>
+    <string name="asteroid_green">Tiểu hành tinh xanh lục</string>
+    <string name="asteroid_gray">Tiểu hành tinh xám</string>
+    <string name="asteroid_blue_1">Tiểu hành tinh xanh lam 1</string>
+    <string name="asteroid_blue_2">Tiểu hành tinh xanh lam 2</string>
+    <string name="gravity_level_details">tốc độ %1$s km/s, không gian %2$s</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">速度</string>
+    <string name="space">空間</string>
+    <string name="space_objects">宇宙の物体</string>
+    <string name="asteroid_green">緑の小惑星</string>
+    <string name="asteroid_gray">灰色の小惑星</string>
+    <string name="asteroid_blue_1">青い小惑星 1</string>
+    <string name="asteroid_blue_2">青い小惑星 2</string>
+    <string name="gravity_level_details">速度 %1$s km/s、空間 %2$s</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">السرعة</string>
+    <string name="space">الفضاء</string>
+    <string name="space_objects">أجسام فضائية</string>
+    <string name="asteroid_green">كويكبات خضراء</string>
+    <string name="asteroid_gray">كويكبات رمادية</string>
+    <string name="asteroid_blue_1">كويكبات زرقاء 1</string>
+    <string name="asteroid_blue_2">كويكبات زرقاء 2</string>
+    <string name="gravity_level_details">السرعة %1$s كم/ث، الفضاء %2$s</string>
+
+</resources>

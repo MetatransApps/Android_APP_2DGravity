@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="speed">سرعت</string>
+    <string name="space">فضا</string>
+    <string name="space_objects">اجرام فضایی</string>
+    <string name="asteroid_green">سیارک‌های سبز</string>
+    <string name="asteroid_gray">سیارک‌های خاکستری</string>
+    <string name="asteroid_blue_1">سیارک‌های آبی 1</string>
+    <string name="asteroid_blue_2">سیارک‌های آبی 2</string>
+    <string name="gravity_level_details">سرعت %1$s km/s، فضا %2$s</string>
+
+</resources>
